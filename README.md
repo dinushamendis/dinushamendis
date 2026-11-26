@@ -1,9 +1,9 @@
+![Dinusha Mendis | Web development and hardware](./profile-banner.gif)
+
 # Hi, I'm Dinusha Mendis
 
-**Web development · User interface design · Personal projects**
+I work on web development and hardware projects. I'm interested in building user-friendly websites and learning how software and electronics can work together.
 
-I'm exploring how to turn ideas into websites that are clear and easy to use. I'm interested in how layout, typography, and navigation help people find what they need.
+I use GitHub to share personal projects and document what I learn along the way.
 
-I use GitHub to keep track of my projects and document what I learn as I build.
-
-[View my repositories](https://github.com/dinushamendis?tab=repositories)
+[Browse my repositories](https://github.com/dinushamendis?tab=repositories)
